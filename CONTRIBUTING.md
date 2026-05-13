@@ -17,7 +17,7 @@ npm run dev
 1. Browse open issues — each has a complexity label and clear acceptance criteria.
 2. Apply to an issue via the [Drips Wave app](https://drips.network/wave) or leave a comment on GitHub.
 3. Wait to be assigned before opening a PR (one contributor per issue per Wave).
-4. Open a PR against `main`, referencing the issue (`Closes #N`).
+4. Open a PR against `develop`, referencing the issue (`Closes #N`).
 5. Address review feedback; maintainer merges and marks the issue resolved.
 
 ## Code Standards
